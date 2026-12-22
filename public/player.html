@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Intercepted</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div id="banner" class="banner hidden"></div>
+  <div class="wrap">
+    <h1>Intercepted</h1>
+    <div class="stamp">CLASSIFIED</div>
+
+    <!-- join form (shown until you're in a room) -->
+    <div id="join" class="card">
+      <input id="room" placeholder="Room code" maxlength="4" autocapitalize="characters">
+      <input id="name" placeholder="Nickname" maxlength="16">
+      <button id="joinBtn" class="primary">Join</button>
+      <p id="joinErr" class="red"></p>
+    </div>
+
+    <!-- game area (filled in by player.js) -->
+    <div id="game" class="hidden">
+      <div class="scorebar">
+        <span id="who"></span>
+        <span id="timer" class="timer"></span>
+      </div>
+      <div id="main"></div>
+      <button id="holdBtn" class="hold hidden">Hold to see my role</button>
+    </div>
+  </div>
+
+  <script src="/socket.io/socket.io.js"></script>
+  <script src="player.js"></script>
+</body>
+</html>

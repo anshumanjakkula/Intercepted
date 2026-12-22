@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <title>Intercepted — Big Screen</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="big">
+  <div id="banner" class="banner hidden"></div>
+  <div class="wrap">
+    <div class="scorebar">
+      <h1>Intercepted <span class="stamp">CLASSIFIED</span></h1>
+      <div id="score"></div>
+    </div>
+    <div id="main"></div>
+    <div class="hostbar">
+      <button id="restartBtn" class="small">Restart game</button>
+      <button id="endBtn" class="small">End game</button>
+    </div>
+  </div>
+
+  <script src="/socket.io/socket.io.js"></script>
+  <script src="screen.js"></script>
+</body>
+</html>
